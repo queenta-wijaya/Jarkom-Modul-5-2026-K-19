@@ -10,7 +10,7 @@
 ## Pembahasan
 
 ## Soal 1. Pembagian alamat dengan VLSM
-
+![img](assets/soal_1.png)<br>
 Prefix kelompok `10.73.0.0/16` dibagi untuk 17 LAN dan 16 link antar-router, sehingga totalnya 33 subnet. Subnet diurutkan dari kebutuhan host terbesar ke terkecil, lalu setiap segmen mendapat prefix terkecil yang masih memuat kebutuhan tersebut.
 
 Sebagai contoh perhitungan, segmen Lab menampung Entry-Plug, Dummy-Plug, dan gateway Ritsuko, jadi butuh 3 alamat host. Jumlah host yang bisa dipakai adalah `2^n - 2`, sehingga `2^2 - 2 = 2` alamat belum cukup dan `2^3 - 2 = 6` alamat cukup. Prefix yang dipakai adalah `32 - 3 = 29`, jadi segmennya `10.73.4.32/29` dengan gateway `10.73.4.33` dan broadcast `10.73.4.39`, menyisakan 3 alamat.
@@ -820,3 +820,9 @@ Pada ketiga node, hitungan jumlah baris `iptables -S`, `iptables -t nat -S`, dan
 ![Simulasi kebakaran pada Shigeru diikuti pemulihan 1 dan 2 yang identik](./assets/soal_20-3.png)
 ![Magi-Balthasar mencatat jumlah baris identik dan rute pulih tanpa duplikasi](./assets/soal_20-4.png)
 ![Magi-Balthasar kembali menjangkau 8.8.8.8 dan port 5000/5001 tetap LISTEN](./assets/soal_20-5.png)
+
+# Revisi
+## Soal 3
+![img](assets/revisi_soal3-1.png)<br>
+![img](assets/revisi_soal_3-2.png)<br>
+Perbaikan: Menambahkan script yang sebelumnya belum lengkap untuk node Asuka serta test ping dari Armisael ke Sachiel berhasil.

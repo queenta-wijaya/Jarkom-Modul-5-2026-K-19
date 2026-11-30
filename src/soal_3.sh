@@ -30,6 +30,10 @@ ip route add 10.73.4.16/28 via 10.73.4.146  # Dock-Crew (Mari)
 ip route add default via 10.73.4.117
 ip route add 10.73.3.224/27 via 10.73.4.150 # Relay-Node (Kaworu)
 #Asuka
+ip route add default via 10.73.4.97
+ip route add 10.73.3.128/26 via 10.73.4.122 # Sachiel/Bunker (Kensuke)
+ip route add 10.73.4.32/29 via 10.73.4.126  # Lab/Entry-Plug/Dummy-Plug (Ritsuko)
+#Fuyutsuki
 ip route add default via 10.73.4.101
 ip route add 10.73.4.56/29 via 10.73.4.130  # Dogma/Lilith/Adam (Toji)
 ip route add 10.73.3.192/27 via 10.73.4.134 # Medic/Pen-Pen/Medic-Bay (Maya)
